@@ -1,0 +1,138 @@
+<!doctype html>
+<!-- Qué es: landing de Prédica Lista (1 clip gratis de una prédica → pack USD 35). Estática, para GitHub Pages o Carrd (USD 0).
+     Aloja la política de privacidad que pide el formulario instantáneo de Meta (#privacidad). https://docs.google.com/forms/d/e/1FAIpQLSfumLr2Wip1YzLlppTWCGpdR19anEtGrg2t_Qfl4sqrp4PtfA/viewform se reemplaza
+     al Formulario de Google «Prédica Lista: pedidos de clip» (cuenta de Thomas, publicado 02/12/2026). Guía: negocio/saber/landing-conversion.md. -->
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Prédica Lista</title>
+<meta name="description" content="Mándenos el link de su prédica y en 48 horas le devolvemos 1 clip vertical con su voz y subtítulos. El primero es gratis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..100,500..800&display=swap" rel="stylesheet">
+<style>
+:root{--noche:#0F1A2B;--papel:#F6F7F4;--tinta:#0F1A2B;--gris:#56657A;--linea:#D9DEE5;--sub:#FFD43B;--blanco:#FFFFFF}
+*{box-sizing:border-box;margin:0}
+body{font-family:Archivo,system-ui,sans-serif;background:var(--papel);color:var(--tinta);font-size:18px;line-height:1.5;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.envase{max-width:1040px;margin:0 auto;padding:0 20px}
+/* hero */
+.hero{background:var(--noche);color:var(--blanco);padding:28px 0 40px}
+.marca{font-weight:800;font-stretch:80%;letter-spacing:.02em;font-size:20px;display:flex;align-items:center;gap:10px}
+.marca i{width:12px;height:12px;border-radius:50%;background:#E5484D;display:inline-block}
+.hero .envase{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero .marca{grid-column:1/-1}
+h1{font-weight:800;font-stretch:78%;font-size:clamp(40px,6.2vw,68px);line-height:1.08;margin:8px 0 18px}
+h1 span{display:inline;background:#000;color:var(--blanco);padding:2px 14px;box-decoration-break:clone;-webkit-box-decoration-break:clone;border-radius:6px}
+.bajada{font-size:20px;color:#C9D2DE;max-width:34ch}
+.cta{display:inline-block;margin-top:26px;background:var(--sub);color:#111;font-weight:800;font-size:20px;text-decoration:none;padding:16px 28px;border-radius:12px;min-height:56px}
+.cta:focus-visible{outline:3px solid var(--blanco);outline-offset:3px}
+.micro{margin-top:12px;font-size:15px;color:#9FB0C4}
+.telefono{justify-self:center;width:min(300px,100%);aspect-ratio:9/16;border-radius:32px;border:10px solid #000;background:#000;overflow:hidden;box-shadow:0 0 0 1px #2A3A52}
+.telefono video{width:100%;height:100%;object-fit:cover;display:block}
+.credito{grid-column:2;justify-self:center;max-width:300px;font-size:13px;color:#9FB0C4;text-align:center;margin-top:-26px}
+/* secciones */
+section{padding:56px 0;border-top:1px solid var(--linea)}
+h2{font-weight:800;font-stretch:85%;font-size:32px;line-height:1.15;margin-bottom:22px}
+.pasos{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;list-style:none;padding:0;counter-reset:p}
+.pasos li{counter-increment:p}
+.pasos li::before{content:counter(p);display:block;font-weight:800;font-size:40px;line-height:1;margin-bottom:8px;color:var(--gris)}
+.pasos b{display:block;font-size:20px;margin-bottom:4px}
+.precios{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.plan{border:1px solid var(--linea);border-radius:14px;padding:24px;background:var(--blanco)}
+.plan.destacado{border:2px solid var(--tinta)}
+.plan .monto{font-weight:800;font-size:36px;font-stretch:85%}
+.plan p{color:var(--gris);margin-top:6px}
+.garantia{margin-top:20px;font-weight:600}
+dl dt{font-weight:800;margin-top:18px}
+dl dd{color:var(--gris);max-width:62ch}
+.final{text-align:center}
+.final .cta{margin-top:8px}
+.legal{font-size:15px;color:var(--gris);max-width:70ch}
+.legal h2{font-size:24px;color:var(--tinta)}
+.legal p{margin-top:10px}
+footer{padding:28px 0 96px;font-size:14px;color:var(--gris);border-top:1px solid var(--linea)}
+.barra{display:none}
+@media (max-width:760px){
+  body{font-size:17px}
+  .hero{padding:18px 0 28px}
+  .hero .envase{grid-template-columns:1fr;gap:14px}
+  h1{font-size:38px;margin:4px 0 12px}
+  .bajada{font-size:17px}
+  .hero .cta,.hero .micro{display:none}
+  .telefono{width:min(230px,62vw);border-width:7px;border-radius:24px}
+  .credito{grid-column:1;margin-top:0}
+  .pasos,.precios{grid-template-columns:1fr}
+  section{padding:40px 0}
+  h2{font-size:27px}
+  .barra{display:block;position:fixed;left:0;right:0;bottom:0;padding:10px 16px calc(10px + env(safe-area-inset-bottom));background:var(--noche);text-align:center;z-index:5}
+  .barra .cta{margin:0;width:100%;text-align:center}
+}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="hero">
+  <div class="envase">
+    <div class="marca"><i aria-hidden="true"></i>Prédica Lista</div>
+    <div>
+      <h1><span>Su prédica del domingo,</span><br><span>lista para Reels.</span></h1>
+      <p class="bajada">Mándenos el link y en 48 horas le devolvemos 1 clip vertical con su voz real y subtítulos grandes. El primero es gratis.</p>
+      <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfumLr2Wip1YzLlppTWCGpdR19anEtGrg2t_Qfl4sqrp4PtfA/viewform">Pedir mi clip gratis</a>
+      <p class="micro">Sin tarjeta. Si no le sirve, no le escribimos más.</p>
+    </div>
+    <div class="telefono"><video src="muestra.mp4" poster="muestra.jpg" controls playsinline preload="none" aria-label="Clip de muestra de 53 segundos"></video></div>
+    <p class="credito">Muestra: prédica de Ernesto Cuevas, licencia CC BY. Él no está asociado a Prédica Lista y no implica respaldo.</p>
+  </div>
+</header>
+
+<main>
+<section><div class="envase">
+  <h2>Cómo funciona</h2>
+  <ol class="pasos">
+    <li><b>Manda el link</b>De YouTube, Facebook o Drive. Nada más.</li>
+    <li><b>Elegimos el momento</b>El más fuerte de la prédica, cortado en una frase entera, nunca a mitad de una idea.</li>
+    <li><b>Lo publica</b>En 48 horas recibe el clip vertical, listo para Reels, Shorts y TikTok.</li>
+  </ol>
+</div></section>
+
+<section><div class="envase">
+  <h2>Precio</h2>
+  <div class="precios">
+    <div class="plan"><div>Clip de prueba</div><div class="monto">Gratis</div><p>1 clip de 1 prédica, una vez por iglesia.</p></div>
+    <div class="plan destacado"><div>Pack por prédica</div><div class="monto">USD 35</div><p>Los 5 mejores clips de cada prédica, en 3 días. Se paga en pesos al cambio del día o en dólares.</p></div>
+  </div>
+  <p class="garantia">En su primera compra paga solo si publica al menos un clip.</p>
+</div></section>
+
+<section><div class="envase">
+  <h2>Preguntas</h2>
+  <dl>
+    <dt>¿Qué tengo que mandar?</dt><dd>Solo el link de la prédica filmada. No hace falta editar nada antes.</dd>
+    <dt>¿Usan voces artificiales?</dt><dd>No. El clip usa su voz real; solo agregamos subtítulos y el corte.</dd>
+    <dt>¿De quién son los clips?</dt><dd>Suyos. Los publica donde quiera.</dd>
+    <dt>¿Y si el clip no me gusta?</dt><dd>Nos dice qué cambiar o lo deja ahí. El de prueba no tiene costo.</dd>
+    <dt>¿Quién está detrás?</dt><dd>Thomas Mendez, desde Buenos Aires. Hacemos el corte con ayuda de software y cada clip se revisa antes de mandarlo.</dd>
+  </dl>
+</div></section>
+
+<section class="final"><div class="envase">
+  <h2>Pruebe con una prédica</h2>
+  <a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfumLr2Wip1YzLlppTWCGpdR19anEtGrg2t_Qfl4sqrp4PtfA/viewform">Pedir mi clip gratis</a>
+</div></section>
+
+<section id="privacidad"><div class="envase legal">
+  <h2>Política de privacidad</h2>
+  <p><b>Responsable:</b> Thomas Mendez (Prédica Lista), Buenos Aires, Argentina.</p>
+  <p><b>Qué datos pedimos:</b> el link de la prédica, el nombre de quien la pide y un contacto (WhatsApp o mail). Nada más.</p>
+  <p><b>Para qué:</b> solo para mandarle el clip de prueba y, si usted contesta, el precio del pack. No vendemos ni compartimos sus datos y no los usamos para publicidad de terceros.</p>
+  <p><b>Cuánto tiempo:</b> hasta que pida la baja o hasta 12 meses sin contacto, lo que pase primero.</p>
+  <p><b>Sus derechos:</b> puede pedir acceso, corrección o borrado respondiendo «baja» a cualquier mensaje nuestro; lo hacemos en hasta 10 días. Ley 25.326 de Protección de Datos Personales. La Agencia de Acceso a la Información Pública, órgano de control de esa ley, atiende denuncias y reclamos.</p>
+  <p><b>Formularios de Facebook o Instagram:</b> si nos dejó sus datos en un formulario de Meta, Meta también los procesa según su propia política.</p>
+</div></section>
+</main>
+
+<footer><div class="envase">Prédica Lista · Buenos Aires · Muestra con licencia CC BY de YouTube (Ernesto Cuevas), sin respaldo del autor.</div></footer>
+<div class="barra"><a class="cta" href="https://docs.google.com/forms/d/e/1FAIpQLSfumLr2Wip1YzLlppTWCGpdR19anEtGrg2t_Qfl4sqrp4PtfA/viewform">Pedir mi clip gratis</a></div>
+</body>
+</html>
